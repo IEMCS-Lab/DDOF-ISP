@@ -1,4 +1,4 @@
-# A Differentiable Discrete Optimization Framework (DDOF) for 2D Electromagnetic Inverse Scattering
+# Training-free Differentiable Optimization for Multi-Scenario 2-D Microwave Imaging
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-required-ee4c2c)
@@ -7,8 +7,6 @@
 
 This repository provides the implementation and data for our DDOF-based
 two-dimensional electromagnetic inverse scattering reconstruction work.
-The project is prepared as companion code for a manuscript planned for
-submission to **IEEE Antennas and Wireless Propagation Letters (AWPL)**.
 
 The code includes preprocessed `.mat` data, the DDOF optimization pipeline,
 evaluation utilities, and visualization scripts for reproducing the
