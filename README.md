@@ -175,27 +175,6 @@ To change the display range, edit `VMIN_REAL`, `VMAX_REAL`, `VMIN_IMAG`, and
 | `FuncLib/ImageFunc.py` | Figure generation utilities |
 | `Imaging/visualize.py` | Visualization entry point |
 
-## Citation
-
-This repository corresponds to our DDOF electromagnetic inverse scattering
-imaging work, planned for submission to:
-
-```text
-IEEE Antennas and Wireless Propagation Letters (AWPL)
-```
-
-The full citation will be updated after the manuscript is accepted or made
-public:
-
-```bibtex
-@article{ddof_awpl,
-  title   = {Paper Title},
-  author  = {Author Name and Author Name},
-  journal = {IEEE Antennas and Wireless Propagation Letters},
-  year    = {Year}
-}
-```
-
 ## Notes
 
 - This repository is research code for paper reproduction.
